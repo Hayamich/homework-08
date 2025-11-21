@@ -1,0 +1,99 @@
+/* Global */
+body {
+    font-family: Arial, sans-serif;
+}
+
+.row {
+    width: 100%;
+    padding: 20px 0;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    overflow: hidden; /* clear floats */
+}
+
+/* Blocks */
+.box {
+    width: 150px;
+    height: 50px;
+    background: #c7c7c7;
+    border: 1px solid #999;
+    margin: 5px;
+}
+
+.big {
+    width: 250px;
+    height: 120px;
+    background: #c7c7c7;
+    border: 1px solid #999;
+    margin: 5px;
+}
+
+.small-block {
+    width: 120px;
+    height: 40px;
+    background: #c7c7c7;
+    border: 1px solid #999;
+    margin: 5px 0;
+}
+
+/* Floats */
+.left { float: left; }
+.right { float: right; }
+
+
+
+
+/* большой блок */
+.big {
+    width: 250px;
+    height: 120px;
+    background: #c7c7c7;
+    margin: 5px;
+    float: right;
+}
+
+/* маленькие блоки */
+.small-block {
+    width: 120px;
+    height: 40px;
+    background: #c7c7c7;
+    margin: 5px 0;
+    border: 1px solid #999;
+}
+
+/* маленькие справа */
+.right-small-group {
+    float: right;
+    margin-right: 10px;
+}
+
+.right-small-group .small-block {
+    float: none;
+}
+
+
+
+
+
+
+/* 5th row: everything centered, two small to the right of big */
+.center-wrap {
+    width: 500px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.center-big {
+    float: left;
+    margin-right: 20px;
+}
+
+.right-mini {
+    float: left;
+    margin-top: 10px;
+}
+
+.right-mini .small-block {
+    margin-left: 0;
+    float: none;
+}
