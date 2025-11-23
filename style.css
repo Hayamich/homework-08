@@ -55,7 +55,7 @@ body {
 /* маленькие блоки */
 .small-block {
     width: 120px;
-    height: 40px;
+    height: 57px;
     background: #c7c7c7;
     margin: 5px 0;
     border: 1px solid #999;
@@ -90,7 +90,7 @@ body {
 
 .right-mini {
     float: left;
-    margin-top: 10px;
+    margin-top: auto;
 }
 
 .right-mini .small-block {
